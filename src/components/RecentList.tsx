@@ -65,3 +65,5 @@ export function RecentList() {
     </View>
   );
 }
+
+export default RecentList;
